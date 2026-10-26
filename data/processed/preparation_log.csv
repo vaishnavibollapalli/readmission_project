@@ -1,0 +1,12 @@
+step,rows,columns,patients,note,rows_removed
+0. Raw data,101766,50,71518,,0
+1. Drop invalid gender,101763,50,71515,3 rows with gender = Unknown/Invalid,3
+2. Drop death/hospice discharges,99340,50,69987,"2,423 encounters; patients cannot be readmitted",2423
+3. Binary target readmit_30,99340,50,69987,<30 -> 1; >30 and NO -> 0,0
+4. ICD-9 -> 9 diagnosis groups,99340,50,69987,diag_1/2/3 replaced by *_group,0
+5. Group admission/discharge codes,99340,50,69987,IDs -> labelled groups; placeholders -> Other/Unknown,0
+6. Missing -> category; collapse rare levels; drop weight,99340,49,69987,weight dropped (97% missing); specialty top-10 + Other + Missing,0
+7. Recode lab 'None' -> 'Not measured',99340,50,69987,added A1C_measured flag,0
+"8. Medications: keep common, summarise rest",99340,36,69987,"kept 7, dropped 16; added n_diabetes_meds, n_med_changes",0
+9. Age midpoint; total_prior_visits,99340,38,69987,,0
+10. encounter_rank for sensitivity analysis,99340,39,69987,,0

@@ -1,0 +1,5 @@
+,ROC-AUC 95% CI,PR-AUC 95% CI
+Rule: any prior inpatient stay,0.597–0.624,0.164–0.205
+Logistic regression,0.655–0.682,0.189–0.226
+Random forest,0.662–0.690,0.213–0.256
+Gradient boosting,0.659–0.687,0.207–0.255

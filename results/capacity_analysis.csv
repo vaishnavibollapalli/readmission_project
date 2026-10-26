@@ -1,0 +1,6 @@
+,recall,recall,recall,precision,precision,precision,lift vs random,lift vs random,lift vs random
+flag top,10%,20%,30%,10%,20%,30%,10%,20%,30%
+model,,,,,,,,,
+Gradient boosting,0.242,0.401,0.52,0.275,0.228,0.197,2.423,2.005,1.735
+Logistic regression,0.216,0.377,0.516,0.245,0.214,0.195,2.161,1.887,1.719
+Random forest,0.242,0.398,0.521,0.275,0.226,0.197,2.423,1.987,1.738

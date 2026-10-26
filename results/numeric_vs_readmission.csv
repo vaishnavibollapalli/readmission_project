@@ -1,0 +1,12 @@
+variable,mean_readmitted,mean_not,median_readmitted,median_not,rank_biserial_r,p_value
+number_inpatient,1.2227,0.5549,0.0,0.0,0.2145,0.0
+time_in_hospital,4.7675,4.3295,4.0,4.0,0.0954,0.0
+number_diagnoses,7.6918,7.3645,9.0,8.0,0.088,0.0
+num_medications,16.9089,15.8595,16.0,15.0,0.0872,0.0
+number_emergency,0.3577,0.178,0.0,0.0,0.064,0.0
+n_med_changes,0.3359,0.2811,0.0,0.0,0.0527,0.0
+num_lab_procedures,44.2221,42.7382,45.0,44.0,0.0438,0.0
+age_mid,66.7315,65.6172,65.0,65.0,0.0432,0.0
+number_outpatient,0.4369,0.3606,0.0,0.0,0.0407,0.0
+num_procedures,1.2827,1.3408,1.0,1.0,-0.0078,0.1528
+n_diabetes_meds,1.1898,1.1871,1.0,1.0,0.007,0.1954

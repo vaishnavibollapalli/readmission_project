@@ -1,0 +1,6 @@
+variable,pct_missing,rate_if_missing,rate_if_present,difference_pp
+medical_specialty,48.94,11.83,10.96,0.87
+payer_code,39.66,11.69,11.19,0.5
+race,2.25,8.42,11.46,-3.03
+A1Cresult,83.05,11.69,9.94,1.75
+max_glu_serum,94.81,11.31,12.75,-1.44
