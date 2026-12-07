@@ -1,0 +1,11 @@
+eb9a60f Vishnavi <vaishnavibollapalli@gmail.com> - README: list all files in the repository
+
+588ff38 Vishnavi <vaishnavibollapalli@gmail.com> - Move figures to images/, rename final report, remove presentation folder; update README
+
+70bd994 Vishnavi <vaishnavibollapalli@gmail.com> - Add readmission project: data, notebooks, report and presentation
+Notebooks 01-04 cover data preparation, EDA, modeling and interactive
+results on the UCI Diabetes 130-US Hospitals data. Includes the final
+report (Word and PDF), the 3D slide deck (single-file standalone
+version plus the img/ based version), figures and result tables.
+
+
