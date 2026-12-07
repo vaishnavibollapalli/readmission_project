@@ -8,8 +8,6 @@ Vishnavi Abhishikta Bollapalli · Amrutha Natasha Kodali · Om Swaroop Reddy Udu
 **Who Comes Back in 30 Days?** (interactive 3D slide deck)
 
 - Online: https://claude.ai/artifact/PPMRREw8uNibYWBB5jp6En (shared link; ask the team for access if it doesn't open)
-- Offline: open `presentation/readmission_3d_standalone.html` in any browser. It is a single file with every
-  figure and the 3D charts built in, so it works without internet.
 
 Keys: ← → or Space to move between slides, O for the overview, D for speaker notes ("Go deeper").
 
@@ -28,13 +26,8 @@ notebooks/
 figures/        all figures used in the report (written by notebooks 02 and 03)
 results/        summary tables (CSV/JSON) written by notebooks 02 and 03
   interactive/  readmission_3d_surface.html, threshold_explorer.html: open in any browser
-report/         final report: Readmission_Final_Report.docx (editable Word version)
-                and Readmission_Final_Report.pdf
-presentation/
-  readmission_3d_standalone.html  the slide deck as one self-contained file (use this one)
-  readmission_3d.html             same deck, loads figures from img/ and fonts/3D library online
-  readmission_3d_offline.html     same as above with a full HTML wrapper
-  img/                            figures used by the deck
+images/         figures used in the presentation (fig01–fig17)
+report/         final report: Readmission_FinalReport.docx
 requirements.txt
 ```
 
