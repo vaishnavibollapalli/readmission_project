@@ -11,24 +11,57 @@ Vishnavi Abhishikta Bollapalli · Amrutha Natasha Kodali · Om Swaroop Reddy Udu
 
 Keys: ← → or Space to move between slides, O for the overview, D for speaker notes ("Go deeper").
 
-## Folder layout
+## Files in this repository
 
 ```
+README.md
+requirements.txt                      Python packages needed to run the notebooks
+
 data/
-  raw/          diabetic_data.csv, IDS_mapping.csv, diabetes.zip   (original UCI download, unmodified)
-  processed/    diabetes_readmission_clean.csv                      (output of notebook 01)
-                preparation_log.csv                                 (row/column counts after each step)
+  raw/
+    diabetic_data.csv                 original UCI dataset (101,766 encounters, 50 columns)
+    IDS_mapping.csv                   lookup table for admission type / source / discharge IDs
+    diabetes.zip                      original UCI download, unmodified
+  processed/
+    diabetes_readmission_clean.csv    cleaned dataset (output of notebook 01)
+    preparation_log.csv               row/column counts after each cleaning step
+
 notebooks/
-  01_data_preparation.ipynb   data description, quality checks, cleaning and recoding
-  02_eda.ipynb                exploratory analysis, statistical tests, adjusted logistic regression
-  03_modeling.ipynb           baselines + logistic regression, random forest, gradient boosting
-  04_interactive_results.ipynb  interactive 3D surface and threshold explorer (Plotly)
-figures/        all figures used in the report (written by notebooks 02 and 03)
-results/        summary tables (CSV/JSON) written by notebooks 02 and 03
-  interactive/  readmission_3d_surface.html, threshold_explorer.html: open in any browser
-images/         figures used in the presentation (fig01–fig17)
-report/         final report: Readmission_FinalReport.docx
-requirements.txt
+  01_data_preparation.ipynb           data description, quality checks, cleaning and recoding
+  02_eda.ipynb                        exploratory analysis, statistical tests, adjusted logistic regression
+  03_modeling.ipynb                   baselines + logistic regression, random forest, gradient boosting
+  04_interactive_results.ipynb        interactive 3D surface and threshold explorer (Plotly)
+
+figures/                              figures used in the report (written by notebooks 02 and 03)
+  fig01_target_and_repeats.png        fig10_age_by_discharge.png
+  fig02_numeric_distributions.png     fig11_adjusted_odds_ratios.png
+  fig03_visit_intensity_boxplots.png  fig12_roc_pr_curves.png
+  fig04_prior_utilization.png         fig13_confusion_matrices.png
+  fig05_categorical_rates.png         fig14_permutation_importance.png
+  fig06_a1c_insulin_race.png          fig15_lr_coefficients.png
+  fig07_correlations.png              fig16_cumulative_gains.png
+  fig08_los_vs_meds.png               fig17_3d_surface.png
+  fig09_a1c_by_diagnosis.png
+
+images/                               copies of fig01–fig17 used in the presentation
+
+results/                              summary tables written by notebooks 02 and 03
+  numeric_vs_readmission.csv          numeric variables: means/medians by outcome, rank-biserial r, p-value
+  categorical_vs_readmission.csv      categorical variables: chi-square test, Cramér's V, lowest/highest-rate group
+  missingness_vs_readmission.csv      readmission rate by missing vs. present values
+  adjusted_odds_ratios.csv            adjusted logistic regression odds ratios with 95% CI and p-values
+  model_test_metrics.csv              test-set metrics (ROC-AUC, PR-AUC, recall, precision, F2, …) for baselines and models
+  model_test_bootstrap_ci.csv         bootstrap 95% CIs for test ROC-AUC and PR-AUC
+  permutation_importance.csv          permutation feature importance for each model
+  capacity_analysis.csv               recall, precision and lift when flagging the top 10/20/30% of patients
+  test_predictions.csv                predicted probabilities from each model for every test encounter
+  modeling_summary.json               train/test split sizes, cross-validation results and best hyperparameters
+  interactive/
+    readmission_3d_surface.html       interactive 3D risk surface (open in any browser)
+    threshold_explorer.html           interactive classification-threshold explorer
+
+report/
+  Readmission_FinalReport.docx        final report (Word)
 ```
 
 ## Reproducing
