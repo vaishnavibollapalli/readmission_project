@@ -3,14 +3,6 @@
 Vishnavi Abhishikta Bollapalli · Amrutha Natasha Kodali · Om Swaroop Reddy Udumula
 3780 Fundamentals of Data Science, Fall 2026
 
-## Presentation
-
-**Who Comes Back in 30 Days?** (interactive 3D slide deck)
-
-- Online: https://claude.ai/artifact/PPMRREw8uNibYWBB5jp6En (shared link; ask the team for access if it doesn't open)
-
-Keys: ← → or Space to move between slides, O for the overview, D for speaker notes ("Go deeper").
-
 ## Files in this repository
 
 ```
